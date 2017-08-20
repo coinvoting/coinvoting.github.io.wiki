@@ -1,0 +1,1 @@
+Coin Voting is inspired process followed by every ERC20 tokenized organisation as well as Ethereum community. Voting conducted does not require coins to leave voter's wallet. Coin Voting is considered as a standard practice and great help for those who value token holders fair participation. 
